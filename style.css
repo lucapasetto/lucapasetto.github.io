@@ -153,6 +153,10 @@ a:focus {
 .pub-badge-workshop { color: #8a5d00; background-color: #f8edcf; }
 .pub-badge-preprint { color: #9a3d23; background-color: #f6e3dc; }
 
+/* Badges on the talks page */
+.pub-badge-talk { color: #3b5568; background-color: #e4eaef; }
+.pub-badge-poster { color: #8a5d00; background-color: #f8edcf; }
+
 @media (max-width: 575.98px) {
     .pub-list li {
         display: block;
